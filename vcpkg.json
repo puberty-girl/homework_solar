@@ -1,0 +1,10 @@
+{
+  "name": "solar-system",
+  "version": "1.0.0",
+  "description": "OpenGL Solar System — university project",
+  "dependencies": [
+    "glad",
+    "glfw3",
+    "glm"
+  ]
+}
